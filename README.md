@@ -1,5 +1,7 @@
 # AION Indian Market Intelligence MCP Server
 
+[![AION-Analytics-India/aion-mcp-server MCP server](https://glama.ai/mcp/servers/AION-Analytics-India/aion-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/AION-Analytics-India/aion-mcp-server)
+
 A Python MCP wrapper for the hosted AION Indian Market Intelligence (IMI) API. The server submits caller-provided Indian financial or policy headlines to the managed API; it does not load model weights or run inference locally. The hosted model and Python API client are proprietary. This MCP wrapper's code is licensed under AGPL-3.0-or-later; the hosted model, its weights and its methodology are not licensed.
 
 AION Analytics Private Limited (India)  
@@ -94,6 +96,11 @@ These are consumer-built workflows around the API result, not bundled ingestion,
 - Returned context is not a calibrated prediction and does not guarantee correctness or market outcomes.
 - This is information infrastructure, not investment advice or a trading recommendation.
 - API quotas and available fields depend on the current plan and API contract.
+
+## Listings
+
+- [Glama](https://glama.ai/mcp/servers/AION-Analytics-India/aion-mcp-server): browse the server's tool and its quality score.
+- Official MCP Registry: `io.github.AION-Analytics-India/aion-indian-market-intelligence-mcp`, version 1.0.7.
 
 ## Links
 
