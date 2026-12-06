@@ -6,7 +6,7 @@ MCP server wrapper for AION Indian Market Intelligence.
 
 **AION Analytics (India) — distinct from Polymathic's AION (astronomy), Aion Analytics LLC (United States), and aion-labs (Israel).**
 
-**License:** AGPL-3.0-or-later (this MCP wrapper). The hosted IMI engine behind the API and the Python SDK are proprietary; no model weights are distributed.
+**License:** AGPL-3.0-or-later covers this MCP wrapper's code only. The hosted IMI engine behind the API and the Python SDK are proprietary; the hosted model, its weights and its methodology are not licensed or distributed.
 
 ---
 
@@ -64,7 +64,7 @@ Hosted API keys are issued with a plan, including a free plan. Choose one at: `h
 }
 ```
 
-**Output:** the tool returns one field, `sector_vector`, mapping each of the 32 AION taxonomy sectors to a signed impact. The example is abbreviated: a real response lists all 32 sectors, and sectors with no modelled impact are `0.0`. Values below are from a real response to the headline above.
+**Output:** the tool returns one field, `sector_vector`, mapping each of the 32 output sectors to a signed impact. The example is abbreviated: a real response lists all 32 sectors, and sectors with no modelled impact are `0.0`. Values below are from a real response to the headline above.
 
 ```json
 {

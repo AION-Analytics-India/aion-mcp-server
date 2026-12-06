@@ -1,6 +1,6 @@
 # AION Indian Market Intelligence MCP Server
 
-A Python MCP wrapper for the hosted AION Indian Market Intelligence (IMI) API. The server submits caller-provided Indian financial or policy headlines to the managed API; it does not load model weights or run inference locally. The hosted model and Python API client are proprietary. This MCP wrapper is licensed under AGPL-3.0-or-later.
+A Python MCP wrapper for the hosted AION Indian Market Intelligence (IMI) API. The server submits caller-provided Indian financial or policy headlines to the managed API; it does not load model weights or run inference locally. The hosted model and Python API client are proprietary. This MCP wrapper's code is licensed under AGPL-3.0-or-later; the hosted model, its weights and its methodology are not licensed.
 
 AION Analytics Private Limited (India)  
 Website: https://aionanalytics.in/  
