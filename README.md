@@ -37,7 +37,7 @@ Configure a production API key in the MCP host's server-side environment:
 export AION_API_KEY="<your_api_key>"
 ```
 
-API keys and entitlements are managed separately from the website demo. The free API plan requires a verified email and server-verified passkey and permits 10 successful requests per rolling 30 days, with at most 10 in any rolling 24 hours. Key issuance is subject to device and network limits. A website demo key is not an API key and cannot be used by this MCP server. See the [current API catalogue](https://aionanalytics.in/apis) for access and plan details. Never put an API key in public source or client-side code.
+API keys and entitlements are managed separately from the website demo. Current plans, limits and key availability are stated only on the API catalogue. A website demo key is not an API key and cannot be used by this MCP server. See the [current API catalogue](https://aionanalytics.in/apis) for access and plan details. Never put an API key in public source or client-side code.
 
 ## Claude Desktop example
 
@@ -106,4 +106,4 @@ These are consumer-built workflows around the API result, not bundled ingestion,
 - [IMI source and documentation](https://github.com/AION-Analytics-India/aion-indian-market-intelligence)
 - [Hugging Face IMI model card](https://huggingface.co/aion-analytics-india/aion-indian-market-intelligence)
 - [Static Hugging Face product page](https://huggingface.co/spaces/aion-analytics-india/aion-indian-market-intelligence)
-- [Website demo-key flow](https://aionanalytics.in/demo/key) (separate from API credentials; live inference has not been independently verified here)
+- [Website demo-key flow](https://aionanalytics.in/demo/key) (separate from API credentials)
