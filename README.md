@@ -1,7 +1,30 @@
-# AION Indian Market Intelligence MCP Server
+# Indian market news to sector impact, for Claude, Cursor and any MCP client
 
 [![AION-Analytics-India/aion-mcp-server MCP server](https://glama.ai/mcp/servers/AION-Analytics-India/aion-mcp-server/badges/score.svg)](https://glama.ai/mcp/servers/AION-Analytics-India/aion-mcp-server)
 [![IMI product page](https://img.shields.io/badge/IMI%20product%20page-aionanalytics.in-0b7285)](https://aionanalytics.in/models/indian-market-intelligence)
+
+Give it one Indian financial headline. It returns a score from -1 to +1 for each of 32 sectors of the Indian market, as JSON.
+
+**Ask your assistant:** "Use AION to score this headline by sector: Brent Crude Jumps Nearly 5% in a Week, WTI Gains Over 5%: Will Rising Oil Prices Hurt Sensex and Nifty?"
+
+Part of the saved result for that headline (Equentis, 14 October 2026), from the [product page](https://aionanalytics.in/models/indian-market-intelligence):
+
+| Sector | Score |
+|---|---|
+| Oil, gas and consumable fuels | +0.625 |
+| Energy | +0.360 |
+| FMCG | -0.120 |
+| Aviation | -0.720 |
+
+The scores are the model's estimate of where an event may help or hurt. They are not price forecasts and not investment advice, and the model can be wrong.
+
+**Needs an API key.** There is a free plan: see the [API catalogue](https://aionanalytics.in/apis).
+
+```bash
+uvx aion-indian-market-intelligence-mcp
+```
+
+## About this server
 
 A Python MCP wrapper for the hosted AION Indian Market Intelligence (IMI) API. The server submits caller-provided Indian financial or policy headlines to the managed API; it does not load model weights or run inference locally. The hosted model and Python API client are proprietary. This MCP wrapper's code is licensed under AGPL-3.0-or-later; the hosted model, its weights and its methodology are not licensed.
 
